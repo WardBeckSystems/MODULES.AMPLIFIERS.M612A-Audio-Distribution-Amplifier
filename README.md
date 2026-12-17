@@ -14,6 +14,8 @@ Ward-Beck Systems M612A, 1983|16. Wiki page: [M612A on WBSps.ca](https://wardbec
 
 <!-- module data: tools/module_specs.py, tools/forum_quotes.py -->
 
+**Rumblings from the factory:** [2 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1983 - M612A - P004 - 1-1.jpg](MANUALS/1983%20-%20M612A%20-%20P004%20-%201-1.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
